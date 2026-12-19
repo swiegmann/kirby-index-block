@@ -1,5 +1,9 @@
 # Kirby Index Block
 
+## 1.0.6
+
+- fix PHP 8.4 deprecation (nullable type in `indexBlockGetOption`)
+
 ## 1.0.5
 
 - fix PHP 8.4 deprecation (nullable types)

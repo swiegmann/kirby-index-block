@@ -48,7 +48,7 @@ Kirby::plugin('swiegmann/index-block', [
 
 
 	'siteMethods' => [
-		'indexBlockGetOption' => function(string $key = null, mixed $default = null) {
+		'indexBlockGetOption' => function(?string $key = null, mixed $default = null) {
 			return kirby()->option('swiegmann.index-block' . ($key ? '.'. $key : ''), $default);
 		},
 
